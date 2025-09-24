@@ -42,3 +42,11 @@ git clone https://github.com/Cytnx-dev/Cytnx.git
 pip install ./Cytnx -vv
 ````
 
+
+***
+
+| Column 1 | Column 2 | Column 3 |
+| -------- | -------- | -------- |
+| cmake    | 3.?   |          |
+| pip      | >=23?   |          |
+| GCC      | >=13.x   |          |
